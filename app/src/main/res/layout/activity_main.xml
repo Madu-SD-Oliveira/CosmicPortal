@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/bg_space"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bg_space"/>
+
+    <TextView
+        android:id="@+id/tvMain"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="150dp"
+        android:layout_gravity="center|top"
+        android:layout_marginHorizontal="50dp"
+        android:text="Tap 'enter' to go through the cosmic portal..."
+        android:textAllCaps="true"
+        android:fontFamily="monospace"
+        android:textColor="#EEEEEE"
+    />
+
+    <Button
+        android:id="@+id/btnPortal"
+        android:layout_width="220dp"
+        android:layout_height="55dp"
+        android:layout_gravity="center"
+        android:text="Enter"
+        android:textSize="18sp"
+        android:textAllCaps="true"
+        android:fontFamily="monospace"
+        android:textColor="#EEEEEE"
+        android:background="@drawable/btn_portal"/>
+
+</FrameLayout>

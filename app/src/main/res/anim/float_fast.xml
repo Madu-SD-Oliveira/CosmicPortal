@@ -1,0 +1,6 @@
+<translate xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="2500"
+    android:fromYDelta="0dp"
+    android:toYDelta="15dp"
+    android:repeatMode="reverse"
+    android:repeatCount="infinite"/>

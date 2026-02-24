@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/bg_space"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bg_space"/>
+    <TextView
+        android:id="@+id/tvSecond"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="250dp"
+        android:layout_gravity="center|bottom"
+        android:layout_marginHorizontal="50dp"
+        android:text="Tap 'return' to go through the cosmic portal again..."
+        android:textAllCaps="true"
+        android:fontFamily="monospace"
+        android:textColor="#EEEEEE"
+        />
+
+    <ImageView
+        android:id="@+id/stars"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0.5"
+        android:scaleType="centerCrop"
+        android:src="@drawable/stars" />
+
+    <ImageView
+        android:id="@+id/planet1"
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:layout_marginTop="80dp"
+        android:layout_marginStart="40dp"
+        android:alpha="0.7"
+        android:src="@drawable/planeta1"/>
+
+    <ImageView
+        android:id="@+id/planet2"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="60dp"
+        android:alpha="0.5"
+        android:src="@drawable/planeta2"/>
+
+    <ImageView
+        android:id="@+id/planet4"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="60dp"
+        android:alpha="0.7"
+        android:src="@drawable/planeta4"/>
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:layout_gravity="center"
+        android:text="Return"
+        android:fontFamily="monospace"
+        android:textAllCaps="true"
+        android:textSize="18sp"
+        android:textColor="#EEEEEE"
+        android:background="@drawable/btn_portal"/>
+
+
+</FrameLayout>
+
